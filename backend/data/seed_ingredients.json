@@ -1,0 +1,346 @@
+{
+  "ingredients": [
+    {
+      "id": "maltodextrin",
+      "name": "Maltodextrin",
+      "category": "carbohydrate",
+      "effects": [
+        {
+          "body_zone": "stomach",
+          "effect_type": "negative",
+          "description": "Rapidly converts to glucose, causing quick blood sugar spikes",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "intestines",
+          "effect_type": "negative",
+          "description": "May alter gut bacteria composition, reducing beneficial strains",
+          "evidence_level": "emerging"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "negative",
+          "description": "High glycemic index (85-105) triggers rapid insulin response",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "glycemic_index": 85,
+        "common_in": ["processed snacks", "sports drinks", "instant puddings"]
+      }
+    },
+    {
+      "id": "carrageenan",
+      "name": "Carrageenan",
+      "category": "emulsifier",
+      "effects": [
+        {
+          "body_zone": "intestines",
+          "effect_type": "negative",
+          "description": "Triggers inflammation in intestinal lining, may worsen IBD symptoms",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "stomach",
+          "effect_type": "negative",
+          "description": "May cause bloating, gas, and digestive discomfort in sensitive individuals",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "negative",
+          "description": "Associated with increased inflammatory markers in blood",
+          "evidence_level": "emerging"
+        }
+      ],
+      "metadata": {
+        "common_in": ["plant milks", "ice cream", "deli meats", "protein bars"]
+      }
+    },
+    {
+      "id": "red_40",
+      "name": "Red 40 (Allura Red AC)",
+      "category": "artificial_dye",
+      "effects": [
+        {
+          "body_zone": "brain",
+          "effect_type": "negative",
+          "description": "Linked to hyperactivity and attention issues in children",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "skin",
+          "effect_type": "negative",
+          "description": "May trigger allergic reactions and skin sensitivity in some individuals",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "advisory",
+          "description": "Some studies suggest potential immune system effects",
+          "evidence_level": "emerging"
+        }
+      ],
+      "metadata": {
+        "e_number": "E129",
+        "common_in": ["candy", "soda", "processed snacks", "medications"]
+      }
+    },
+    {
+      "id": "yellow_5",
+      "name": "Yellow 5 (Tartrazine)",
+      "category": "artificial_dye",
+      "effects": [
+        {
+          "body_zone": "brain",
+          "effect_type": "negative",
+          "description": "Associated with behavioral changes and hyperactivity in sensitive children",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "skin",
+          "effect_type": "negative",
+          "description": "Known to cause hives, itching, and skin rashes in aspirin-sensitive individuals",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "lungs",
+          "effect_type": "negative",
+          "description": "May trigger asthma symptoms in sensitive individuals",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "e_number": "E102",
+        "common_in": ["candy", "chips", "soda", "cereal", "pickles"]
+      }
+    },
+    {
+      "id": "sodium_nitrate",
+      "name": "Sodium Nitrate",
+      "category": "preservative",
+      "effects": [
+        {
+          "body_zone": "heart",
+          "effect_type": "negative",
+          "description": "May convert to nitrosamines, compounds linked to cardiovascular stress",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "negative",
+          "description": "Can affect oxygen transport in blood when converted to nitrites",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "stomach",
+          "effect_type": "negative",
+          "description": "May form carcinogenic nitrosamines in acidic stomach environment",
+          "evidence_level": "emerging"
+        }
+      ],
+      "metadata": {
+        "e_number": "E251",
+        "common_in": ["bacon", "ham", "hot dogs", "deli meats", "jerky"]
+      }
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame",
+      "category": "artificial_sweetener",
+      "effects": [
+        {
+          "body_zone": "brain",
+          "effect_type": "negative",
+          "description": "May trigger headaches and migraines in sensitive individuals",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "intestines",
+          "effect_type": "negative",
+          "description": "May alter gut microbiome composition",
+          "evidence_level": "emerging"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "advisory",
+          "description": "Controversial; some studies suggest metabolic effects despite zero calories",
+          "evidence_level": "emerging"
+        }
+      ],
+      "metadata": {
+        "e_number": "E951",
+        "common_in": ["diet soda", "sugar-free gum", "low-calorie desserts"]
+      }
+    },
+    {
+      "id": "high_fructose_corn_syrup",
+      "name": "High Fructose Corn Syrup",
+      "category": "sweetener",
+      "effects": [
+        {
+          "body_zone": "liver",
+          "effect_type": "negative",
+          "description": "Excess fructose metabolism can lead to fatty liver development",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "stomach",
+          "effect_type": "negative",
+          "description": "Disrupts hunger hormones, may increase appetite and cravings",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "negative",
+          "description": "Contributes to insulin resistance and elevated triglycerides",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "heart",
+          "effect_type": "negative",
+          "description": "Associated with increased risk of cardiovascular disease",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "common_in": ["soda", "processed foods", "condiments", "bakery items"]
+      }
+    },
+    {
+      "id": "polysorbate_80",
+      "name": "Polysorbate 80",
+      "category": "emulsifier",
+      "effects": [
+        {
+          "body_zone": "intestines",
+          "effect_type": "negative",
+          "description": "May disrupt intestinal barrier function, contributing to leaky gut",
+          "evidence_level": "emerging"
+        },
+        {
+          "body_zone": "stomach",
+          "effect_type": "negative",
+          "description": "Can alter gut microbiota composition",
+          "evidence_level": "emerging"
+        }
+      ],
+      "metadata": {
+        "e_number": "E433",
+        "common_in": ["ice cream", "salad dressings", "pickles", "processed foods"]
+      }
+    },
+    {
+      "id": "biotin",
+      "name": "Biotin (Vitamin B7)",
+      "category": "vitamin",
+      "effects": [
+        {
+          "body_zone": "skin",
+          "effect_type": "positive",
+          "description": "Supports healthy skin, hair, and nail growth",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "brain",
+          "effect_type": "positive",
+          "description": "Plays role in neurotransmitter function and cognitive health",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "muscles",
+          "effect_type": "positive",
+          "description": "Helps convert nutrients into energy for muscle function",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "common_in": ["eggs", "nuts", "salmon", "fortified cereals"]
+      }
+    },
+    {
+      "id": "vitamin_c",
+      "name": "Vitamin C (Ascorbic Acid)",
+      "category": "vitamin",
+      "effects": [
+        {
+          "body_zone": "skin",
+          "effect_type": "positive",
+          "description": "Essential for collagen production, supports skin elasticity and healing",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "positive",
+          "description": "Powerful antioxidant that protects cells from free radical damage",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "bones",
+          "effect_type": "positive",
+          "description": "Required for collagen formation in bones and cartilage",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "common_in": ["citrus fruits", "berries", "peppers", "fortified foods"]
+      }
+    },
+    {
+      "id": "omega_3",
+      "name": "Omega-3 Fatty Acids",
+      "category": "fatty_acid",
+      "effects": [
+        {
+          "body_zone": "heart",
+          "effect_type": "positive",
+          "description": "Reduces triglycerides, supports healthy blood pressure and heart rhythm",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "brain",
+          "effect_type": "positive",
+          "description": "Critical for brain cell structure and cognitive function",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "positive",
+          "description": "Anti-inflammatory properties reduce chronic inflammation markers",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "common_in": ["fatty fish", "flaxseeds", "chia seeds", "walnuts"]
+      }
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "category": "mineral",
+      "effects": [
+        {
+          "body_zone": "skin",
+          "effect_type": "positive",
+          "description": "Supports wound healing and may reduce acne severity",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "blood",
+          "effect_type": "positive",
+          "description": "Essential for immune cell function and antibody production",
+          "evidence_level": "established"
+        },
+        {
+          "body_zone": "brain",
+          "effect_type": "positive",
+          "description": "Important for neurotransmitter function and memory",
+          "evidence_level": "established"
+        }
+      ],
+      "metadata": {
+        "common_in": ["oysters", "red meat", "poultry", "beans", "nuts"]
+      }
+    }
+  ]
+}

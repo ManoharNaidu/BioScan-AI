@@ -1,0 +1,34 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+.metadata
+
+# Build outputs
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+
+# Android
+**/android/.gradle/
+**/android/captures/
+**/android/build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db

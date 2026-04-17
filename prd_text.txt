@@ -1,0 +1,235 @@
+
+
+
+PRODUCT REQUIREMENTS DOCUMENT
+BioScan AI
+Decoding the chemistry of your food into the language of your body.
+
+
+
+
+
+
+CONFIDENTIAL — INTERNAL USE ONLY
+
+1. Executive Summary
+
+BioScan AI is an intelligent health-tech mobile application engineered to close the gap between opaque food labeling and a user's actual physiological reality. By combining Optical Character Recognition (OCR), barcode scanning, and Large Language Model (LLM) intelligence, BioScan AI deconstructs ingredient lists and nutritional tables in real time — not merely reporting what is in a food product, but predicting and visualizing how those ingredients will interact with each individual user's unique health profile.
+
+
+The application targets health-conscious consumers, those managing chronic conditions, and anyone seeking transparency in food decisions, delivering a personalized, science-backed analysis at the point of purchase.
+
+2. Problem Statement
+
+2.1 The Label Blindness Epidemic
+The average food product label contains 15–30 ingredients, many of which are chemical compounds, preservatives, emulsifiers, and artificial dyes that most consumers neither recognize nor understand. This "label blindness" leads to uninformed consumption of ingredients with documented physiological effects, including:
+Maltodextrin — high glycemic index; spikes blood glucose rapidly
+Carrageenan — documented inflammatory properties affecting gut health
+Red 40, Yellow 5 — artificial dyes linked to hyperactivity and allergic responses
+Sodium nitrate — preservative associated with cardiovascular and cellular stress
+Aspartame — debated neuro-impact in sensitive individuals
+
+2.2 Gaps in Existing Solutions
+Current market solutions fall into one of two inadequate categories:
+
+
+2.3 The Opportunity
+No current consumer-grade application combines: (a) real-time scanning of both barcoded and non-barcoded products, (b) personalized health profile matching, and (c) a dynamic visual representation of how specific ingredients impact specific body systems. BioScan AI fills this void.
+
+3. Goals & Objectives
+
+3.1 Business Goals
+Achieve 100,000 registered users within 12 months of v1.0 launch
+Establish BioScan AI as the category-defining "food intelligence" app in health-tech
+Generate revenue through a freemium subscription model (Free / Pro / Family tiers)
+Build a proprietary ingredient-to-biological-impact dataset as a defensible data moat
+
+3.2 Product Goals
+Enable any user to scan a food product and receive a personalized health impact report within 5 seconds
+Surface chemical additives and their systemic effects in plain, jargon-free language
+Provide a uniquely engaging body-map visualization that makes abstract physiological effects tangible
+Track cumulative dietary impact over time to reveal trend patterns
+
+3.3 User Goals
+Understand what I am putting in my body beyond just calories and macros
+Get alerts when food products conflict with my personal health goals or conditions
+Feel confident and informed when making food decisions in-store or online
+See the real-world impact of my dietary habits over weeks and months
+
+4. Target Users & Personas
+
+4.1 Primary Personas
+
+
+4.2 Secondary Users
+Nutritionists and dietitians using the app as a client education tool
+Personal trainers supplementing meal plan coaching
+Individuals with rare or complex dietary restrictions
+
+5. Detailed Feature Requirements
+
+5.1 Feature Area A: The Deep-Scan Engine
+5.1.1 Input Methods
+
+
+5.1.2 Decomposition Engine Output
+Upon successful scan, the engine must produce a structured output covering all four layers:
+
+Macronutrients: Protein (g), Total Carbohydrates (g), Dietary Fiber (g), Sugars (g), Total Fat (g), Saturated Fat (g), Trans Fat (g)
+Micronutrients: All listed vitamins (A, C, D, E, K, B-complex) and minerals (Iron, Calcium, Potassium, Magnesium, Zinc, Sodium) as % Daily Value
+Chemical Additives: Full extraction and classification of E-numbers, preservatives, emulsifiers, artificial sweeteners (Aspartame, Sucralose, Acesulfame-K), artificial dyes (Red 40, Yellow 5, Blue 1), and flavor enhancers (MSG, Disodium Inosinate)
+Derived Metrics: Glycemic Index estimate, Inflammatory Score (proprietary 0–10 scale), Gut Health Score, and Antioxidant Load
+
+5.1.3 Performance Requirements
+Barcode scan to results: ≤ 3 seconds on standard LTE connection
+OCR scan to results: ≤ 5 seconds
+OCR accuracy target: ≥ 94% on standard food product labels in adequate lighting
+Offline mode: Last 20 scanned products accessible without connectivity
+
+5.2 Feature Area B: Personalized Threat Detection (Safety Filter)
+5.2.1 User Health Profile Setup
+During onboarding, users configure a detailed health profile that drives all personalization:
+
+
+5.2.2 Alert Tier System
+Threats are communicated through a three-tier alert system:
+
+
+5.2.3 Goal-Based Contextual Flags (Example Logic)
+Goal: Hair Health → Flag: Excess Vitamin A palmitate (>10,000 IU potential toxicity); Positive: Biotin, Zinc, Silica presence
+Goal: Gut Health → Flag: Carrageenan, Polysorbate 80, High-fructose corn syrup; Positive: Prebiotics, Inulin, Resistant starch
+Goal: Skin Clarity → Flag: High glycemic carbs (GI > 70), Dairy derivatives; Positive: Antioxidants (Vitamin C, E, Lycopene)
+Goal: Muscle Gain → Flag: < 20g protein per serving, trans fats; Positive: Complete protein profiles, BCAAs, Creatine
+Condition: Type 2 Diabetes → Flag: Added sugars > 5g, GI > 55, Maltodextrin; Positive: Fiber > 5g, Chromium presence
+
+5.3 Feature Area C: The Bio-Impact Visualizer
+5.3.1 The Anatomy Map
+The centerpiece of the BioScan AI experience is an interactive 2D human silhouette rendered in the Flutter UI using Lottie animations. The silhouette displays anatomical regions as selectable zones, each independently animated based on the scanned product's ingredient profile.
+
+
+5.3.2 Interaction Model
+Default View: Upon scan completion, all affected body zones animate simultaneously, providing an at-a-glance impact summary
+Tap to Drill Down: Tapping any body zone expands a panel listing specific ingredients affecting that zone, with plain-language explanations and links to supporting research
+Impact Intensity Scale: Animations scale in intensity (subtle glow → strong pulse → alarming flash) based on the severity and quantity of the triggering ingredient
+Positive/Negative Duality: Each zone can simultaneously show both positive and negative effects (e.g., skin zone glows for Vitamin C but shows red dots for high sugar)
+
+5.3.3 Energy & Glucose Visualization
+A dedicated "Energy Timeline" widget displays a predicted post-consumption glucose curve:
+X-axis: Time post-consumption (0 to 180 minutes)
+Y-axis: Relative blood glucose level (normalized, not clinical)
+Visualization: Smooth curve showing predicted spike, peak, and crash arc, color-coded from green (steady) to red (extreme spike)
+Companion metric: Estimated energy duration before next hunger signal
+
+5.4 Feature Area D: Alternative Recommendations
+Following any scan with a Warning or Red alert, the app surfaces 2–3 alternative products from the database:
+Matching Criteria: Similar flavor profile/product category, same convenience tier (packaged snack vs. packaged snack), meets user's health profile criteria
+Clean Score Comparison: Side-by-side comparison of the scanned product versus the recommended alternative using the proprietary Impact Score
+Store Availability Signal: Where data permits, indicate whether the alternative is available in nearby stores (Phase 2 feature)
+
+5.5 Feature Area E: Historical Impact Tracking
+Available from v1.0 onward, the History module provides cumulative dietary intelligence:
+
+
+6. Technical Architecture
+
+6.1 System Architecture Overview
+
+
+6.2 Data Flow — Scan to Results
+The following sequence describes the complete data flow for a standard OCR scan:
+User opens camera in app; Flutter activates ML Kit OCR module
+User frames the ingredient label; ML Kit extracts raw text on-device
+Extracted text is sent via HTTPS POST to FastAPI analysis endpoint with user profile payload
+FastAPI pre-processes text (normalizes, strips noise) and performs initial ingredient tokenization
+Tokenized ingredient list is queried against the Vector Database to retrieve known biological effect mappings
+Enriched ingredient data + user profile + vector results are assembled into a structured prompt for the Claude API
+Claude API returns a structured JSON response: ingredient classifications, impact scores, per-zone body effects, plain-language explanations
+FastAPI normalizes the Claude response and returns a final impact report JSON to the Flutter client
+Flutter client renders the Bio-Impact Visualizer, alert banners, ingredient breakdown, and alternative recommendations
+
+6.3 AI & LLM Design Considerations
+Model: Claude (Anthropic) — preferred for its nuanced, safety-conscious natural language output and structured JSON response reliability
+Prompt Engineering: System prompts will be versioned and A/B tested; they will explicitly instruct the model to link all impact claims to biochemical mechanisms, not speculation
+Guardrails: All LLM outputs pass through a post-processing validation layer that checks for hallucinated ingredient claims before surfacing to users
+Retrieval-Augmented Generation (RAG): The Vector Database enables the LLM to ground its responses in the proprietary knowledge graph rather than relying solely on training data
+Fallback: If LLM call fails or times out, the app falls back to the static "known dangerous ingredients" lookup list to ensure the user receives at minimum a basic safety check
+
+7. Non-Functional Requirements
+
+
+
+8. Detailed User Journeys
+
+8.1 Primary Journey: First Scan Experience
+
+
+8.2 Journey: Weekly Impact Review
+User opens "My Body" tab at end of week
+App presents animated body map with 7-day cumulative heatmap overlay
+Zones with repeated negative exposure glow orange/red; positively-loaded zones glow green
+User taps "Gut Health" zone — sees Carrageenan appeared in 4 of 7 days of scans
+App presents a "Quick Win" recommendation: substitute one product to eliminate repeated Carrageenan exposure
+User reviews trend line showing Inflammatory Score improving 12% vs. previous week
+
+9. Release Roadmap & MVP Phases
+
+
+
+10. Monetization Model
+
+
+
+11. Ethical & Compliance Considerations
+
+11.1 Medical Disclaimer Framework
+
+A mandatory Medical Disclaimer must appear: (a) during onboarding, (b) within every scan result screen in a persistent footer, and (c) in the App Store / Play Store description
+The disclaimer must state: "BioScan AI provides educational information about food ingredients. It is not a medical device and does not provide medical diagnosis, treatment, or advice. Consult a qualified healthcare professional before making dietary changes, especially if you have a medical condition."
+All "impact" claims in the app must link to peer-reviewed nutritional studies in the "Deep Info" section — no unsupported assertions are permitted
+
+11.2 Data Privacy & Security
+HIPAA Considerations: While BioScan AI is not a covered entity, it handles health-related data and must implement security standards consistent with HIPAA best practices
+GDPR Compliance: Full GDPR compliance required for EU users including right to erasure, data portability, and explicit consent for any health data processing
+CCPA Compliance: California Consumer Privacy Act compliance for US users
+Health Data: User health profiles, conditions, and goals are never sold or shared with third parties, advertisers, or insurance entities under any circumstances
+Anonymized Research: Aggregated, de-identified scan data may be used for product improvement with explicit opt-in consent only
+
+11.3 Scientific Integrity
+The ingredient-to-biological-effect knowledge graph must be built from peer-reviewed sources only (PubMed, Cochrane Reviews, EFSA opinions, FDA GRAS status)
+Claims must be distinguished between "established" (strong evidence), "emerging" (limited studies), and "advisory" (population-level concern) using clear in-app labeling
+A Scientific Advisory Board (SAB) of registered dietitians and clinical nutritionists must review and approve the knowledge graph on a quarterly basis
+Any ingredient marked as harmful must display the mechanism of harm, the dose threshold where applicable, and the quality of evidence
+
+12. Success Metrics & KPIs
+
+
+
+13. Risks & Mitigations
+
+
+
+14. Open Questions & Dependencies
+
+14.1 Open Product Questions
+Should the Bio-Map support 3D rotation in Phase 2, or is 2D sufficient for the initial engagement goal?
+What is the minimum viable knowledge graph size (number of ingredients mapped) to launch Alpha with credibility?
+Should the Energy/Glucose curve be described as "predicted" or "estimated"? Legal and UX implications require review.
+Is gamification (streaks, badges, "clean eating challenges") in scope for v1.0, or deferred to v1.5?
+What is the strategy for handling controversial or emerging science ingredients (e.g., seed oils debate)?
+
+14.2 External Dependencies
+Open Food Facts API: Rate limits, data quality, and terms of service must be formally reviewed before commercial deployment
+Claude API (Anthropic): SLA and pricing at production scale to be confirmed; fallback model to be identified
+App Store & Google Play Review: Health app categories subject to enhanced review; submission strategy and medical disclaimer language must be pre-approved by legal
+Scientific Advisory Board: Must be constituted and initial knowledge graph review completed before Beta launch
+
+15. Appendix
+
+A. Glossary of Key Terms
+
+
+B. Competitive Landscape Summary
+
+
+End of Document — BioScan AI PRD v1.0
+Confidential — For internal review purposes only
